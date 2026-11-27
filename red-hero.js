@@ -24,7 +24,7 @@ const rand = mulberry32(61126), rr = (a, b) => a + (b - a) * rand();
 
 let renderer;
 try { renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: false }); } catch (e) { return; }
-renderer.setClearColor(0xfaf5f4, 1);   // white
+renderer.setClearColor(0x000000, 1);   // black
 
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(FOV, 1, 0.1, 250);
