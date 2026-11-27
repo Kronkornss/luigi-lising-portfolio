@@ -157,7 +157,7 @@ const rockMat = new THREE.ShaderMaterial({
       float tex = vn(vLocal*3.)*.6 + vn(vLocal*9.)*.4;
       vec3 base = mix(vec3(.80,.76,.76), vec3(.96,.93,.93), tex);
       vec3 c = base*(.62 + .38*ndl) + vec3(.80,.08,.12)*ndl*.14*(.5+tex) + vec3(.85,.10,.14)*fr*(.25+.75*ndl)*.55;
-      c = mix(c, vec3(.98,.96,.96), .65*smoothstep(12., 48., length(vW - cameraPosition)));
+      c = mix(c, vec3(.02,.01,.01), .65*smoothstep(12., 48., length(vW - cameraPosition)));
       gl_FragColor = vec4(c, 1.);
     }`
 });
